@@ -142,49 +142,63 @@ html[data-theme='apple'] {
 }
 
 /* ============================================================
-   附加主题：主站（默认）— 对齐 worldstip.com 视觉
-   米纸渐变底 + 顶部彩虹条 + 圆角毛玻璃 + 朱红强调
+   附加主题：main（默认）— 对齐 worldstip.com 暗金玻璃风
    ============================================================ */
 html[data-theme='main'] {
-  --bg: #FBF6EC;
-  --card: rgba(255, 253, 247, 0.82);
-  --card-deep: #EFE6D5;
-  --border: #B9A995;
-  --border-light: rgba(185, 169, 149, 0.35);
-  --text: #3A2E28;
-  --muted: #7A6E62;
-  --accent: #A63A2B;
-  --accent-light: #C9564A;
-  --accent-dark: #7A2A1E;
-  --shadow: 0 6px 22px rgba(58, 46, 40, 0.10);
-  --shadow-lg: 0 14px 38px rgba(58, 46, 40, 0.16);
-  --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 22px;
+  --bg:#0d1416; --bg-2:#141d20;
+  --text:#f5efe2; --ink:#f5efe2;
+  --muted:#b9b2a3; --text-secondary:#b9b2a3; --text-tertiary:#8e887c;
+  --gold:#e8c98a; --gold-2:#f6e2b8; --gold-dim:#b89a5c;
+  --accent:#e8c98a; --accent-light:#f6e2b8; --accent-dark:#b89a5c;
+  --glass:rgba(28,38,41,.62); --glass-2:rgba(34,45,48,.78);
+  --brd:rgba(232,201,138,.22); --brd-2:rgba(255,255,255,.09);
+  --border:rgba(232,201,138,.28); --border-light:rgba(255,255,255,.10);
+  --card:rgba(28,38,41,.62); --card-deep:rgba(34,45,48,.78);
+  --surface:rgba(28,38,41,.72); --surface-solid:#141d20;
+  --text-primary:#f5efe2;
+  --green:#e8c98a;
+  --mustard:#e8c98a;
+  --shadow:0 20px 50px rgba(0,0,0,.42),0 2px 10px rgba(0,0,0,.3);
+  --shadow-lg:0 20px 50px rgba(0,0,0,.42),0 2px 10px rgba(0,0,0,.3);
+  --shadow-sm:0 4px 16px rgba(0,0,0,.3);
+  --shadow-md:0 10px 30px rgba(0,0,0,.36);
+  --font-sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  --font-serif:Georgia,"Times New Roman","Songti SC","SimSun",serif;
+  --radius-sm:8px; --radius-md:14px; --radius-lg:20px;
 }
 html[data-theme='main'] body {
-  background-color: #FBF6EC;
-  background-image: linear-gradient(160deg, #FFFDF8 0%, #FBF6EC 42%, #F3EADB 100%);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(1200px 600px at 15% -10%, rgba(232,201,138,.10), transparent 60%),
+    radial-gradient(900px 500px at 90% 0%, rgba(10,132,255,.07), transparent 60%);
   background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--font-sans);
 }
-/* 顶部彩虹条 */
-html[data-theme='main'] body::before {
-  content: "";
-  position: fixed;
-  inset: 0 0 auto 0;
-  height: 4px;
-  z-index: 100;
-  background: linear-gradient(90deg, #A63A2B 0%, #D9A441 22%, #2F4A3C 44%, #2C7FB8 66%, #8B5A7A 84%, #A63A2B 100%);
-}
-/* 圆角毛玻璃 */
+html[data-theme='main'] body::before { display: none; }
 html[data-theme='main'] .site-header {
-  background: rgba(255, 253, 247, 0.78);
-  backdrop-filter: blur(16px) saturate(150%);
-  -webkit-backdrop-filter: blur(16px) saturate(150%);
-  border-bottom: 1px solid rgba(185, 169, 149, 0.4);
-  position: sticky;
-  top: 0;
-  z-index: 60;
+  background: rgba(13,20,22,.78);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-bottom: 1px solid var(--brd);
+  position: sticky; top: 0; z-index: 60;
+}
+html[data-theme='main'] .site-header .container { height: 64px; }
+html[data-theme='main'] .brand,
+html[data-theme='main'] .brand a { color: var(--ink) !important; }
+html[data-theme='main'] .brand .dot,
+html[data-theme='main'] .brand-tag { color: var(--gold) !important; }
+html[data-theme='main'] .site-header nav a { color: var(--ink-2) !important; }
+html[data-theme='main'] .site-header nav a:hover { color: var(--gold) !important; }
+html[data-theme='main'] .site-header nav a.nav-home {
+  color: var(--gold) !important;
+  border: 1px solid var(--brd) !important;
+  border-radius: 999px;
+  background: var(--glass);
+  padding: 7px 13px;
+}
+html[data-theme='main'] .site-header nav a.nav-home:hover {
+  background: rgba(232,201,138,.14); color: var(--gold-2) !important;
 }
 html[data-theme='main'] .card,
 html[data-theme='main'] .stat-bar,
@@ -192,14 +206,56 @@ html[data-theme='main'] .wc-hero,
 html[data-theme='main'] .route-card,
 html[data-theme='main'] .tool-card,
 html[data-theme='main'] .prov-card,
-html[data-theme='main'] .review-card {
-  background: rgba(255, 253, 247, 0.82) !important;
-  backdrop-filter: blur(12px) saturate(140%);
-  -webkit-backdrop-filter: blur(12px) saturate(140%);
+html[data-theme='main'] .review-card,
+html[data-theme='main'] .pf-card,
+html[data-theme='main'] .day-card,
+html[data-theme='main'] .side-card,
+html[data-theme='main'] .rr-card {
+  background: var(--glass) !important;
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid var(--brd) !important;
   border-radius: var(--radius-lg) !important;
-  box-shadow: var(--shadow-lg);
+  box-shadow: var(--shadow) !important;
+  color: var(--text);
 }
-html[data-theme='main'] .card,
-html[data-theme='main'] .route-card,
-html[data-theme='main'] .tool-card,
-html[data-theme='main'] .prov-card { border: 1px solid rgba(185, 169, 149, 0.45); }
+html[data-theme='main'] .card:hover,
+html[data-theme='main'] .route-card:hover,
+html[data-theme='main'] .prov-card:hover { border-color: rgba(232,201,138,.45) !important; }
+html[data-theme='main'] a { color: var(--gold); }
+html[data-theme='main'] .section-title,
+html[data-theme='main'] h1, html[data-theme='main'] h2, html[data-theme='main'] h3 { color: var(--ink); }
+html[data-theme='main'] .muted,
+html[data-theme='main'] .meta,
+html[data-theme='main'] small { color: var(--ink-2); }
+html[data-theme='main'] footer.site-footer {
+  background: var(--glass-2);
+  border-top: 1px solid var(--brd);
+  color: var(--ink-3);
+}
+html[data-theme='main'] footer.site-footer a { color: var(--gold); }
+html[data-theme='main'] .stamp,
+html[data-theme='main'] .type-badge,
+html[data-theme='main'] .inline-label { border-color: var(--brd); color: var(--gold); }
+html[data-theme='main'] .sticker { background: var(--glass); color: var(--gold); }
+html[data-theme='main'] .crumb a { color: var(--ink-2); }
+html[data-theme='main'] .crumb a:hover { color: var(--gold); }
+html[data-theme='main'] ::selection { background: rgba(232,201,138,.3); color: #fff; }
+
+/* 主站风格下弱化装饰彩屑，避免暗金底上彩色跳脱 */
+html[data-theme='main'] .confetti { opacity: .18 !important; filter: saturate(.55) hue-rotate(-10deg); }
+html[data-theme='main'] .stage { border-color: var(--brd) !important; background: rgba(13,20,22,.35) !important; }
+html[data-theme='main'] .hub-stats { background: var(--glass) !important; border-color: var(--brd) !important; backdrop-filter: blur(10px); }
+html[data-theme='main'] .hub-title { text-shadow: 0 2px 20px rgba(0,0,0,.4); }
+
+/* 中央圆徽：暗金玻璃替代硬编码米色 */
+html[data-theme='main'] .hub-badge {
+  background: rgba(20,29,32,.82) !important;
+  border-color: var(--brd) !important;
+  box-shadow: 0 0 0 10px rgba(232,201,138,.06), 0 20px 50px rgba(0,0,0,.45) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+html[data-theme='main'] .hub-badge .hub-title { color: var(--gold-2) !important; }
+html[data-theme='main'] .hub-badge .hub-kicker { color: var(--gold) !important; }
+html[data-theme='main'] .hub-sub { color: var(--ink-2) !important; }
