@@ -1,9 +1,103 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<link rel="icon" href="/favicon.ico" sizes="any">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>WorldStip — 全国摩托路线地图</title>
+<!-- SEO:BEGIN -->
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="keywords" content="摩托行,摩托车路线,市区周边短途,骑行路线,map.html,GPX,禁摩合规,WorldStip">
+<link rel="canonical" href="https://moto.worldstip.com/map.html">
+<link rel="alternate" hreflang="en" href="https://moto.worldstip.com/en/map.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://moto.worldstip.com/map.html">
+<link rel="alternate" hreflang="x-default" href="https://moto.worldstip.com/map.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="摩托行 MOTO">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://moto.worldstip.com/map.html">
+<meta property="og:title" content="WorldStip — 全国摩托路线地图">
+<meta property="og:description" content="摩托行市区周边摩托车短途路线库。">
+<meta property="og:image" content="https://moto.worldstip.com/assets/og-cover.png">
+<meta property="og:image:alt" content="WorldStip — 全国摩托路线地图">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@WorldStip">
+<meta name="twitter:title" content="WorldStip — 全国摩托路线地图">
+<meta name="twitter:description" content="摩托行市区周边摩托车短途路线库。">
+<meta name="twitter:image" content="https://moto.worldstip.com/assets/og-cover.png">
+<script type="application/ld+json" id="moto-jsonld">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://moto.worldstip.com/map.html#webpage",
+  "url": "https://moto.worldstip.com/map.html",
+  "name": "WorldStip — 全国摩托路线地图",
+  "description": "摩托行市区周边摩托车短途路线库。",
+  "inLanguage": "zh-CN",
+  "isAccessibleForFree": true,
+  "dateModified": "2026-12-03",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "摩托行 MOTO",
+    "alternateName": "MOTO · Motorcycle Routes in China",
+    "url": "https://moto.worldstip.com/"
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "WorldStip",
+        "url": "https://worldstip.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "摩托行 MOTO",
+        "url": "https://moto.worldstip.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "WorldStip — 全国摩托路线地图",
+        "url": "https://moto.worldstip.com/map.html"
+      }
+    ]
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      "meta[name=description]"
+    ]
+  },
+  "mainEntity": {
+    "@type": "Article",
+    "headline": "WorldStip — 全国摩托路线地图",
+    "alternativeHeadline": "Route Map · MOTO",
+    "description": "摩托行市区周边摩托车短途路线库。",
+    "inLanguage": "zh-CN",
+    "dateModified": "2026-12-03",
+    "author": {
+      "@type": "Organization",
+      "name": "MrdT",
+      "url": "https://worldstip.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "摩托行 MOTO",
+      "url": "https://moto.worldstip.com/"
+    },
+    "isPartOf": {
+      "@type": "WebPage",
+      "@id": "https://moto.worldstip.com/map.html#webpage"
+    }
+  }
+}
+</script>
+<!-- SEO:END -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <style>
@@ -399,6 +493,39 @@
 <link rel="stylesheet" href="/theme-bridge.css" />
 <link rel="stylesheet" href="/themes.css" />
 <script src="/themes.js"></script>
+
+<!-- MOTO_CORE_I18N:CSS -->
+<style id="moto-core-i18n-css">
+html[data-lang="en"] .i18n-zh,
+html[data-lang="both"] .i18n-zh{display:inline}
+html[data-lang="en"] .i18n-en{display:inline}
+html[data-lang="zh"] .i18n-en{display:none!important}
+html[data-lang="en"] .i18n-zh{display:none!important}
+html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-serif);font-size:.82em;line-height:1.5;color:#6b6258;margin-top:2px;opacity:.92}
+.i18n-en{font-family:var(--font-serif)}
+.moto-lang{position:fixed;top:14px;right:14px;z-index:2147483000;display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(255,255,255,.94);border:1px solid rgba(120,95,55,.28);box-shadow:0 4px 16px rgba(60,40,20,.12);backdrop-filter:blur(6px);font:600 12px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.moto-lang button{cursor:pointer;border:0;background:transparent;color:#5a4630;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.moto-lang button.on{background:#7a5c34;color:#fff}
+@media(prefers-color-scheme:dark){.moto-lang{background:rgba(28,26,24,.9);border-color:rgba(230,210,170,.25)}.moto-lang button{color:#e8dcc6}}
+</style>
+<script id="moto-core-i18n-js">
+(function(){
+  var K='moto-lang',L='both';
+  try{L=localStorage.getItem(K)||'both'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='both';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+    var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
+  apply(L);
+  function mount(){if(document.querySelector('.moto-lang'))return;
+    var b=document.createElement('div');b.className='moto-lang';b.setAttribute('role','group');b.setAttribute('aria-label','Language / 语言');
+    [['zh','中'],['en','EN'],['both','中+EN']].forEach(function(p){var x=document.createElement('button');x.type='button';x.textContent=p[1];x.setAttribute('data-v',p[0]);x.onclick=function(){apply(p[0])};b.appendChild(x)});
+    document.body.appendChild(b);apply(L)}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();
+})();
+</script>
+<!-- MOTO_CORE_I18N:END -->
+
+<!-- MOTO_EN_DESC -->
 </head>
 <body class="motogo-map">
 
@@ -406,12 +533,12 @@
 
 <header class="site-header">
   <div class="container">
-    <a href="/" class="brand">摩托行<span class="dot">.</span><span class="brand-tag">市区周边短途行</span></a>
+    <a href="/" class="brand"><span class="i18n-zh">摩托行</span><span class="i18n-en">MOTO</span><span class="dot">.</span><span class="brand-tag"><span class="i18n-zh">市区周边短途行</span><span class="i18n-en">Short rides around the city</span></span></a>
     <nav>
-      <a href="/">市区周边路线库</a>
-      <a href="/map.html">路线地图</a>
-      <a href="/api-docs/">数据 API</a>
-      <a class="nav-home" href="https://worldstip.com/" target="_blank" rel="noopener noreferrer">返回主站 ↗</a>
+      <a href="/"><span class="i18n-zh">市区周边路线库</span><span class="i18n-en">City-route library</span></a>
+      <a href="/map.html"><span class="i18n-zh">路线地图</span><span class="i18n-en">Route map</span></a>
+      <a href="/api-docs/"><span class="i18n-zh">数据 API</span><span class="i18n-en">Data API</span></a>
+      <a class="nav-home" href="https://worldstip.com/" target="_blank" rel="noopener noreferrer"><span class="i18n-zh">返回主站 ↗</span><span class="i18n-en">Back to main site ↗</span></a>
     </nav>
   </div>
 </header>
@@ -421,7 +548,7 @@
     <div class="loading-indicator" id="loadingIndicator">加载中...</div>
     <div><strong id="routeCount">0</strong> 路线</div>
     <div><strong id="cityCount">0</strong> 城市</div>
-    <div><strong id="provCount">0</strong> 省份</div>
+    <div><strong id="provCount">0</strong> <span class="i18n-zh">省份</span><span class="i18n-en">Province</span></div>
   </div>
 </nav>
 
@@ -429,7 +556,7 @@
   <div id="map"></div>
 
   <div class="focus-bar" id="focusBar" hidden>
-    <span class="fb-label">单线聚焦</span>
+    <span class="fb-label"><span class="i18n-zh">单线聚焦</span><span class="i18n-en">Single-route focus</span></span>
     <span class="fb-name" id="fbName"></span>
     <span class="fb-prov" id="fbProv"></span>
     <button id="fbExit" title="退出聚焦（也支持 ESC / 点地图空白处）">退出 ✕</button>
@@ -446,12 +573,12 @@
         <span class="dot"></span> 路线
       </button>
       <button class="layer-btn wp active" data-layer="waypoints">
-        <span class="dot"></span> 途经点
+        <span class="dot"></span> <span class="i18n-zh">途经点</span><span class="i18n-en">Waypoints</span>
       </button>
     </div>
 
     <div class="filter-section">
-      <h3>省份</h3>
+      <h3><span class="i18n-zh">省份</span><span class="i18n-en">Province</span></h3>
       <div class="province-list" id="provinceList"></div>
     </div>
 

@@ -3,21 +3,22 @@
 (function () {
   var KEY = 'motogo-theme';
   var THEMES = [
+    { id: 'main', label: '主站' },
     { id: 'vintage', label: '复古' },
     { id: 'apple', label: '苹果' }
   ];
-  var ALLOWED = { vintage: 1, apple: 1 };
+  var ALLOWED = { main: 1, vintage: 1, apple: 1 };
   function apply(id) {
-    // 老访客可能存着已下线的风格（win95/punk/guofeng），一律回落复古
-    if (!ALLOWED[id]) id = 'vintage';
+    // 老访客可能存着已下线的风格（win95/punk/guofeng），一律回落主站
+    if (!ALLOWED[id]) id = 'main';
     if (id !== 'vintage') document.documentElement.setAttribute('data-theme', id);
     else document.documentElement.removeAttribute('data-theme');
     try { localStorage.setItem(KEY, id); } catch (e) {}
     return id;
   }
   // 启动：立即应用已存主题（脚本在 <head>，先于首次绘制）
-  var saved = 'vintage';
-  try { saved = localStorage.getItem(KEY) || 'vintage'; } catch (e) {}
+  var saved = 'main';
+  try { saved = localStorage.getItem(KEY) || 'main'; } catch (e) {}
   apply(saved);
 
   function mount() {
@@ -40,8 +41,8 @@
       bar.appendChild(b);
     });
     function sync() {
-      var cur = 'vintage';
-      try { cur = ALLOWED[localStorage.getItem(KEY)] ? localStorage.getItem(KEY) : 'vintage'; } catch (e) {}
+      var cur = 'main';
+      try { cur = ALLOWED[localStorage.getItem(KEY)] ? localStorage.getItem(KEY) : 'main'; } catch (e) {}
       bar.querySelectorAll('button').forEach(function (b) {
         var on = b.dataset.themeId === cur;
         b.classList.toggle('on', on);

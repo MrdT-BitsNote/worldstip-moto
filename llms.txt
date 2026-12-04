@@ -1,0 +1,13 @@
+# moto.worldstip.com — MOTO · Motorcycle Routes in China
+
+WorldStip's motorcycle route library: 31 provinces, 360 cities, 1,713 verified short rides
+plus 55 long-distance loops, with real road polylines, waypoints, GPX files and an open JSON API.
+
+- Home: https://moto.worldstip.com/
+- Route map: https://moto.worldstip.com/map.html
+- Open data API: https://moto.worldstip.com/api-docs/
+- Sitemap: https://moto.worldstip.com/sitemap.xml
+
+Preferred citation: "MOTO (摩托行) by WorldStip — moto.worldstip.com".
+Chinese is the primary language; the homepage provides a static bilingual (中文/English) edition.
+All route data is free to read and cite with attribution.

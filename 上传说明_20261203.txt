@@ -1,0 +1,37 @@
+moto.worldstip.com 上传包说明
+================================
+
+文件：moto.worldstip_20261203_bilingual.tar.gz
+大小：77 MB（4962 条目）
+SHA-256：d6fdab81f7bb7158d183db759f2607b0eaee9af36e6b220e65982a0410e408e7
+
+本版内容
+--------
+1. 中文目录名乱码修复（69 个 cp866→utf8 双重编码目录，原导致 204 个图片 404）。
+2. {SITE} 占位符死链修复；5 个重定向桩页规范化。
+3. 全站视觉对齐 worldstip.com：新增「主站」主题（米纸渐变 + 彩虹条 + 圆角毛玻璃 + 朱红）并设为默认，原「复古/苹果」仍可切换。
+4. 全站 SEO 重建（2143 页 canonical / hreflang / OG / Twitter / JSON-LD），含 sitemap.xml、robots.txt（AI 爬虫白名单）、llms.txt、llms-full.txt、favicon.ico。
+5. 双语推广：首页 + 50 个核心页（31 省页 / 15 城市页 / map / api-docs）已做成静态中英双语，原始 HTML 同时含中英，Google 可直接索引。
+6. 语言切换器三态：中 / EN / 中+EN（默认双语），状态存 localStorage。
+
+双语覆盖范围
+------------
+- 首页 index.html：191 组中英标签
+- 31 个省页：每页 60-160 组
+- 15 个城市页：每页 40-100 组
+- map.html、api-docs.html、api-docs/index.html：10-14 组
+- 1892 个路线深页保留中文正文（专有地名密集，避免机器翻译失真）
+
+部署方式
+--------
+解压 tar.gz 到站点根目录（moto.worldstip.com 的 web root），覆盖同名文件。
+注意：
+- 目录名必须为正确的中文（如 reviews/anhui/...），不要转码。
+- .htaccess 与 _headers 需保留，用于 SPA 回退与静态缓存策略。
+
+终审结果
+--------
+- 2143 页 / 4534 URL：4xx=0、5xx=0
+- HTML 结构、JS、JSON 语法：全部通过
+- 核心页双语覆盖：50/50
+- SEO：站点级文件齐全，数量口径统一为 1713（1658 短途 + 55 长途）

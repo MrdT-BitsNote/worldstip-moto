@@ -1,0 +1,23 @@
+# moto.worldstip.com
+User-agent: *
+Allow: /
+Disallow: /deploy/
+Disallow: /*.json$
+
+Sitemap: https://moto.worldstip.com/sitemap.xml
+
+# AI / LLM crawlers are welcome
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://moto.worldstip.com/sitemap.xml
