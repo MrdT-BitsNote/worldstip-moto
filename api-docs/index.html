@@ -126,6 +126,34 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 <!-- MOTO_CORE_I18N:END -->
 
 <!-- MOTO_EN_DESC -->
+<!-- MOTO_I18N:CSS -->
+<style id="moto-i18n-css">
+html[data-lang="en"] .i18n-zh,
+html[data-lang="both"] .i18n-zh{display:inline}
+html[data-lang="en"] .i18n-en{display:inline}
+html[data-lang="zh"] .i18n-en{display:none!important}
+html[data-lang="en"] .i18n-zh{display:none!important}
+html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-serif);font-size:.82em;line-height:1.5;color:var(--gold);margin-top:2px;opacity:.92}
+.i18n-en{font-family:var(--font-serif)}
+.moto-lang{position:fixed;top:14px;right:14px;z-index:2147483000;display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(13,20,22,.9);border:1px solid rgba(232,201,138,.28);box-shadow:0 4px 16px rgba(0,0,0,.3);backdrop-filter:blur(6px);font:600 12px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.moto-lang button{cursor:pointer;border:0;background:transparent;color:#b9b2a3;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.moto-lang button.on{background:#e8c98a;color:#0d1416}
+</style>
+<script id="moto-i18n-js">
+(function(){
+  var K='moto-lang',L='zh';
+  try{L=localStorage.getItem(K)||'zh'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='zh';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+    var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
+  apply(L);
+  function mount(){if(document.querySelector('.moto-lang'))return;
+    var b=document.createElement('div');b.className='moto-lang';b.setAttribute('role','group');b.setAttribute('aria-label','Language / 语言');
+    [['zh','中'],['en','EN'],['both','中+EN']].forEach(function(p){var x=document.createElement('button');x.type='button';x.textContent=p[1];x.setAttribute('data-v',p[0]);x.onclick=function(){apply(p[0])};b.appendChild(x)});
+    document.body.appendChild(b);apply(L)}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();
+})();
+</script>
 </head> <body> <header class="site-header"> <div class="container"> <a href="/" class="brand"><span class="i18n-zh">摩托行</span><span class="i18n-en">MOTO</span><span class="dot">.</span><span class="brand-tag"><span class="i18n-zh">市区周边短途行</span><span class="i18n-en">Short rides around the city</span></span></a> <nav> <a href="/"><span class="i18n-zh">市区周边路线库</span><span class="i18n-en">City-route library</span></a>  <a href="/map.html"><span class="i18n-zh">路线地图</span><span class="i18n-en">Route map</span></a> <a href="/api-docs/"><span class="i18n-zh">数据 API</span><span class="i18n-en">Data API</span></a> <a class="nav-home" href="https://worldstip.com/" target="_blank" rel="noopener noreferrer"><span class="i18n-zh">返回主站 ↗</span><span class="i18n-en">Back to main site ↗</span></a> </nav> </div> </header> <main class="container container--wide">  <div class="ad-hero" data-astro-cid-azxzs7nu> <div class="ad-eyebrow" data-astro-cid-azxzs7nu>开放数据 API · Open Data</div> <h1 class="ad-h1" data-astro-cid-azxzs7nu>摩托路线 × 城市点位<br data-astro-cid-azxzs7nu>一站式 JSON 数据</h1> <p class="ad-sub" data-astro-cid-azxzs7nu> 1713 条摩托车骑行路线（1658 条市区周边实测短途 + 55 条跨市长途环线），
       覆盖 31 个省区、360 个地市，
       每条附抽稀轨迹 polyline 与 5022 个途经点坐标。
