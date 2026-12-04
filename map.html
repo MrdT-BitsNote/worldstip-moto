@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <meta charset="UTF-8">
@@ -555,7 +555,7 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 })();
 </script>
 </head>
-<body class="motogo-map">
+<body lang="en" class="motogo-map">
 
 
 
@@ -573,9 +573,9 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 <nav class="top-bar">
   <div class="logo">WorldStip</div>
   <div class="stats">
-    <div class="loading-indicator" id="loadingIndicator">加载中...</div>
-    <div><strong id="routeCount">0</strong> 路线</div>
-    <div><strong id="cityCount">0</strong> 城市</div>
+    <div class="loading-indicator" id="loadingIndicator"><span class="i18n-zh">加载中...</span><span class="i18n-en">Loading...</span></div>
+    <div><strong id="routeCount">0</strong><span class="i18n-zh">路线</span><span class="i18n-en">Lu route</span></div>
+    <div><strong id="cityCount">0</strong><span class="i18n-zh">城市</span><span class="i18n-en"> Chengshi</span></div>
     <div><strong id="provCount">0</strong> <span class="i18n-zh">省份</span><span class="i18n-en">Province</span></div>
   </div>
 </nav>
@@ -587,19 +587,18 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
     <span class="fb-label"><span class="i18n-zh">单线聚焦</span><span class="i18n-en">Single-route focus</span></span>
     <span class="fb-name" id="fbName"></span>
     <span class="fb-prov" id="fbProv"></span>
-    <button id="fbExit" title="退出聚焦（也支持 ESC / 点地图空白处）">退出 ✕</button>
+    <button id="fbExit" title="退出聚焦（也支持 ESC / 点地图空白处）"><span class="i18n-zh">退出 ✕</span><span class="i18n-en">Close ✕</span></button>
   </div>
 
   <aside class="side-panel">
     <div class="panel-header">
-      <h2>数据总览</h2>
-      <div class="subtitle">摩托路线 + 途经点</div>
+      <h2><span class="i18n-zh">数据总览</span><span class="i18n-en">Data overview</span></h2>
+      <div class="subtitle"><span class="i18n-zh">摩托路线 + 途经点</span><span class="i18n-en">Motorcycle routes + waypoints</span></div>
     </div>
 
     <div class="layer-toggle">
       <button class="layer-btn route active" data-layer="routes">
-        <span class="dot"></span> 路线
-      </button>
+        <span class="dot"></span><span class="i18n-zh">路线</span><span class="i18n-en">Route</span></button>
       <button class="layer-btn wp active" data-layer="waypoints">
         <span class="dot"></span> <span class="i18n-zh">途经点</span><span class="i18n-en">Waypoints</span>
       </button>
@@ -611,21 +610,19 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
     </div>
 
     <div class="content-list" id="contentList">
-      <div style="text-align:center;padding:40px 20px;color:var(--text-tertiary);font-size:13px;">
-        选择省份或缩放地图查看数据
-      </div>
+      <div style="text-align:center;padding:40px 20px;color:var(--text-tertiary);font-size:13px;"><span class="i18n-zh">选择省份或缩放地图查看数据</span><span class="i18n-en">Xuanze Shengfen Huo Suofang Ditu Chakan Shuju</span></div>
     </div>
   </aside>
 
   <div class="legend">
-    <h4>图例</h4>
+    <h4><span class="i18n-zh">图例</span><span class="i18n-en">Legend</span></h4>
     <div class="legend-item">
       <div class="legend-line" style="background: var(--accent)"></div>
-      <span>骑行路线</span>
+      <span><span class="i18n-zh">骑行路线</span><span class="i18n-en">Riding routes</span></span>
     </div>
     <div class="legend-item">
       <div class="legend-dot" style="background: #8B5E3C"></div>
-      <span>途经点 / 集合点</span>
+      <span><span class="i18n-zh">途经点 / 集合点</span><span class="i18n-en">Waypoints / meeting points</span></span>
     </div>
   </div>
 </div>
