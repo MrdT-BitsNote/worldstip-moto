@@ -324,3 +324,83 @@ html[data-theme='main'] .moto-lang button.on {
   html[data-theme='main'] .site-header nav a { margin-left: 12px !important; font-size: 12px !important; }
   html[data-theme='main'] .site-header nav a.nav-home { margin-left: 12px !important; }
 }
+
+/* ===== 英文模式：手风琴城市卡片改为横排可读（中文沿用竖排设计） ===== */
+html:lang(en) .acc-card .acc-name,
+html:lang(en) .acc-card .acc-data,
+html:lang(en) .acc-card .acc-tier {
+  writing-mode: horizontal-tb !important;
+  text-orientation: mixed !important;
+}
+html:lang(en) .acc-card {
+  flex: 0 0 96px !important;
+  padding: 46px 10px 12px !important;
+  align-items: flex-start !important;
+}
+html:lang(en) .acc-name {
+  font-size: 15px !important;
+  letter-spacing: 0 !important;
+  margin: 0 0 8px !important;
+  word-break: break-word;
+  max-width: 100%;
+}
+html:lang(en) .acc-data {
+  font-size: 9px !important;
+  letter-spacing: 0 !important;
+  margin-bottom: 8px !important;
+  white-space: normal !important;
+}
+html:lang(en) .acc-card:hover {
+  flex: 0 0 340px !important;
+}
+html:lang(en) .acc-card .acc-name,
+html:lang(en) .acc-card .acc-data,
+html:lang(en) .acc-card .acc-blurb,
+html:lang(en) .acc-card .acc-top,
+html:lang(en) .acc-card .acc-supply,
+html:lang(en) .acc-card .acc-enter {
+  color: var(--ink) !important;
+}
+html:lang(en) .acc-card {
+  background: rgba(20,29,32,.72) !important;
+  border-color: var(--brd) !important;
+  color: var(--ink) !important;
+}
+html:lang(en) .acc-card .acc-tier { color: var(--gold) !important; }
+
+/* 英文 hero 在浅色水墨图上加深描边，提升对比度 */
+html:lang(en) .wc-hero-overlay h1,
+html:lang(en) .hero-eyebrow,
+html:lang(en) .hero-sub {
+  text-shadow: 0 1px 2px rgba(0,0,0,.85), 0 0 10px rgba(0,0,0,.6) !important;
+}
+html:lang(en) .wc-hero-overlay {
+  background: linear-gradient(180deg, rgba(0,0,0,.15) 0%, rgba(13,20,22,.72) 62%, var(--bg) 100%) !important;
+}
+html:lang(en) .wc-hero-overlay h1 { color: #fff !important; }
+html:lang(en) .hero-sub { color: #f0e8d8 !important; }
+
+/* 英文卡片数据：确保 3 段信息完整显示，不被卡片高度截断 */
+html:lang(en) .acc-card .acc-data {
+  font-size: 8.5px !important;
+  line-height: 1.45 !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+  max-height: 60px !important;
+  overflow: visible !important;
+}
+html:lang(en) .acc-card .acc-name {
+  font-size: 14px !important;
+  line-height: 1.25 !important;
+  min-height: 34px !important;
+}
+
+/* 超长英文名（如 Guangdong long-distance loop）允许换行、不溢出卡片 */
+html:lang(en) .acc-card .acc-name {
+  white-space: normal !important;
+  overflow-wrap: break-word !important;
+  word-break: break-word !important;
+  max-width: 100% !important;
+  font-size: 13px !important;
+}
+html:lang(en) .acc-card:hover .acc-name { font-size: 18px !important; white-space: normal !important; }
