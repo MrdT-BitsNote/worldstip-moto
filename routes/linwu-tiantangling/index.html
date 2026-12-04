@@ -30,7 +30,7 @@
   "description": "天堂岭（湖南称天头岭）位于临武县与广东连州市交界处，海拔 1711 米，是南岭山脉簸箕系主峰、湘粤界山，山顶有万亩高山草甸、杜鹃花海与云海景观，被誉为”离天空最近的草甸”。本线从禁摩区外极南的临武县城集合点南行入山，经舜峰镇鸭池塘村（海拔 660 米）沿 8 公里机耕路登顶…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "天堂岭（湖南称天头岭）位于临武县与广东连州市交界处，海拔 1711 米，是南岭山脉簸箕系主峰、湘粤界山，山顶有万亩高山草甸、杜鹃花海与云海景观，被誉为”离天空最近的草甸”。本线从禁摩区外极南的临武县城集合点南行入山，经舜峰镇鸭池塘村（海拔 660 米）沿 8 公里机耕路登顶…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

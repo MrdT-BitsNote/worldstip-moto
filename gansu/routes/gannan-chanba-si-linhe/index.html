@@ -30,7 +30,7 @@
   "description": "甘南东线的人文山水组合：卓尼禅定寺为格鲁派与萨迦派共存的古寺，洮河从寺前流过、七月柳林翠屏；再东行入临潭冶力关——赤壁幽谷、冶海湖与明代卫城旧址同在一处，历史上是茶马互市重镇；沿途洮河谷地公路弯缓景阔，建议两日骑行宿冶力关镇。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "甘南东线的人文山水组合：卓尼禅定寺为格鲁派与萨迦派共存的古寺，洮河从寺前流过、七月柳林翠屏；再东行入临潭冶力关——赤壁幽谷、冶海湖与明代卫城旧址同在一处，历史上是茶马互市重镇；沿途洮河谷地公路弯缓景阔，建议两日骑行宿冶力关镇。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

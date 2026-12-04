@@ -30,7 +30,7 @@
   "description": "沿白龙江-西汉水谷地东北行约55公里到成县：西狭颂摩崖石刻为东汉\"汉隶书法三颂\"之一，崖壁栈道下瀑布深潭相伴，是全国保存最完好的汉代摩崖珍品；再顺访飞龙峡中的杜甫草堂——诗圣流寓同谷的故居遗址，山水与书法在同一天双重朝圣。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "沿白龙江-西汉水谷地东北行约55公里到成县：西狭颂摩崖石刻为东汉\"汉隶书法三颂\"之一，崖壁栈道下瀑布深潭相伴，是全国保存最完好的汉代摩崖珍品；再顺访飞龙峡中的杜甫草堂——诗圣流寓同谷的故居遗址，山水与书法在同一天双重朝圣。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

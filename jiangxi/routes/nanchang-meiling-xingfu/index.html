@@ -30,7 +30,7 @@
   "description": "梅岭最安静的跑山线：从湾里西行至幸福水库，路况好、车少、弯缓，是梅岭三条热门线中人车流量最低的一条。公路沿溪谷缓坡上行，两侧杉木与竹林交替，水库藏在深山处，适合想安静跑山不赶时间的骑手。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "梅岭最安静的跑山线：从湾里西行至幸福水库，路况好、车少、弯缓，是梅岭三条热门线中人车流量最低的一条。公路沿溪谷缓坡上行，两侧杉木与竹林交替，水库藏在深山处，适合想安静跑山不赶时间的骑手。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

@@ -30,7 +30,7 @@
   "description": "莽山位于宜章县、湘粤交界，是国家级自然保护区与森林公园，主峰五指峰海拔近 1900 米，有金鞭大峡谷、观音古寺、云海霞光与亚热带常绿阔叶林。本线从禁摩区外的五盖山集合点南行深入莽山，直达五指峰景区（全国单线最长、高差千米的五指峰缆车与 8 公里双层悬空栈道），是郴州最硬核的长途高山攻山线…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "莽山位于宜章县、湘粤交界，是国家级自然保护区与森林公园，主峰五指峰海拔近 1900 米，有金鞭大峡谷、观音古寺、云海霞光与亚热带常绿阔叶林。本线从禁摩区外的五盖山集合点南行深入莽山，直达五指峰景区（全国单线最长、高差千米的五指峰缆车与 8 公里双层悬空栈道），是郴州最硬核的长途高山攻山线…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

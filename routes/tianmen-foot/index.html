@@ -30,7 +30,7 @@
   "description": "本线在张家界市区（永定区）串联大庸府城、普光禅寺、土家风情园（土司行宫）与天门山山脚索道下站，是一次完整的市区人文骑游，景点集中、路面平整，适合慢骑与市井探访。天门山是世界知名的高山胜地，但通天大道 99 道弯禁止私人摩托车与自行车通行——骑友须把车停在山脚…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "本线在张家界市区（永定区）串联大庸府城、普光禅寺、土家风情园（土司行宫）与天门山山脚索道下站，是一次完整的市区人文骑游，景点集中、路面平整，适合慢骑与市井探访。天门山是世界知名的高山胜地，但通天大道 99 道弯禁止私人摩托车与自行车通行——骑友须把车停在山脚…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

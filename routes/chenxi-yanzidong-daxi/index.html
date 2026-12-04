@@ -30,7 +30,7 @@
   "description": "燕子洞景区位于辰溪县火马冲镇、距怀化五十余公里，属岩溶地貌，山势险峻、沟壑幽深、林木葱茏、溪水淙淙，有悬崖峭壁的“一线天”、险峻幽深的燕子洞、高峡平湖与玉龙湖泛舟，以及绝壁琴钟、玉清池、三贤鼎立、天生桥等三十余处景观，沟、水、洞、林兼备，雄、奇、秀、幽毕集…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "燕子洞景区位于辰溪县火马冲镇、距怀化五十余公里，属岩溶地貌，山势险峻、沟壑幽深、林木葱茏、溪水淙淙，有悬崖峭壁的“一线天”、险峻幽深的燕子洞、高峡平湖与玉龙湖泛舟，以及绝壁琴钟、玉清池、三贤鼎立、天生桥等三十余处景观，沟、水、洞、林兼备，雄、奇、秀、幽毕集…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

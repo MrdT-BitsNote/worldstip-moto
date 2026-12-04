@@ -30,7 +30,7 @@
   "description": "张家界大峡谷位于慈利县三官寺，谷内绝壁对峙、瀑布飞泻，横跨峡谷的云天渡玻璃桥是世界最长最高的玻璃桥之一；邻近的龙王洞为大型溶洞景观。本线从市区东行串联大峡谷玻璃桥与龙王洞，是张家界东向的山水+刺激体验骑游，可挑战玻璃桥、探溶洞奇观，山路弯多，建议早出发、结伴控速。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "张家界大峡谷位于慈利县三官寺，谷内绝壁对峙、瀑布飞泻，横跨峡谷的云天渡玻璃桥是世界最长最高的玻璃桥之一；邻近的龙王洞为大型溶洞景观。本线从市区东行串联大峡谷玻璃桥与龙王洞，是张家界东向的山水+刺激体验骑游，可挑战玻璃桥、探溶洞奇观，山路弯多，建议早出发、结伴控速。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

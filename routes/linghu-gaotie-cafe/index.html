@@ -30,7 +30,7 @@
   "description": "酃湖公园与衡阳东站高铁新城是衡阳城东（禁摩区外）的现代休闲片区，酃湖湖面开阔、湖滨绿道适宜慢骑，高铁商圈综合体与文创咖啡馆聚集。本线在禁摩区外的城东串起酃湖公园、衡阳东站商圈与湘江东路风光，路面平整、湖景与新城兼具，是市区骑手下午约骑、喝咖啡、看湖的轻松短途（城区核心禁摩，本线全程在禁摩区外）。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "酃湖公园与衡阳东站高铁新城是衡阳城东（禁摩区外）的现代休闲片区，酃湖湖面开阔、湖滨绿道适宜慢骑，高铁商圈综合体与文创咖啡馆聚集。本线在禁摩区外的城东串起酃湖公园、衡阳东站商圈与湘江东路风光，路面平整、湖景与新城兼具，是市区骑手下午约骑、喝咖啡、看湖的轻松短途（城区核心禁摩，本线全程在禁摩区外）。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

@@ -30,7 +30,7 @@
   "description": "茅岩河位于永定区西部、是澧水支流上的一段峡谷河道，两岸奇峰对峙、碧水萦回，有“天下第一湾”“小三峡”之称，沿河公路弯绕临水、无需预约、无门票，是张家界市区西向最便捷的亲水骑游。本线从市区大庸府城西行进入茅岩河峡谷车道，沿河兜风赏峡江风光，夏季可体验茅岩河漂流，是张家界“山水在路上”的经典亲水线。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "茅岩河位于永定区西部、是澧水支流上的一段峡谷河道，两岸奇峰对峙、碧水萦回，有“天下第一湾”“小三峡”之称，沿河公路弯绕临水、无需预约、无门票，是张家界市区西向最便捷的亲水骑游。本线从市区大庸府城西行进入茅岩河峡谷车道，沿河兜风赏峡江风光，夏季可体验茅岩河漂流，是张家界“山水在路上”的经典亲水线。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

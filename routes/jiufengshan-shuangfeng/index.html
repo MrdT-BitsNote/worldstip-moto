@@ -30,7 +30,7 @@
   "description": "九峰山森林公园位于双峰县南部，九峰连绵、林木葱郁，是双峰的登高名山与城市后花园，山间步道、观景台与原始次生林相映，登高可俯瞰双峰丘陵田园。本线从珠山公园集合点南行进入九峰山，驰骋盘山弯道、登山眺远，是娄底南线经典的攻山压弯+森林登高线，单程约 55km、可一日往返，可顺访曾国藩故居富厚堂…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "九峰山森林公园位于双峰县南部，九峰连绵、林木葱郁，是双峰的登高名山与城市后花园，山间步道、观景台与原始次生林相映，登高可俯瞰双峰丘陵田园。本线从珠山公园集合点南行进入九峰山，驰骋盘山弯道、登山眺远，是娄底南线经典的攻山压弯+森林登高线，单程约 55km、可一日往返，可顺访曾国藩故居富厚堂…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

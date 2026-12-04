@@ -30,7 +30,7 @@
   "description": "河西走廊与黄土高原的分水岭骑线：沿G312连续爬升至乌鞘岭垭口（约3000米），一侧是祁连冷龙岭雪峰、一侧是黄土丘陵沟壑，垭口的风把云撕成旗；下山进天祝县城，可续骑抓喜秀龙草原或绕马牙雪山山麓公路，一天之内完成从沙漠边缘到高原牧场的垂直切换。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "河西走廊与黄土高原的分水岭骑线：沿G312连续爬升至乌鞘岭垭口（约3000米），一侧是祁连冷龙岭雪峰、一侧是黄土丘陵沟壑，垭口的风把云撕成旗；下山进天祝县城，可续骑抓喜秀龙草原或绕马牙雪山山麓公路，一天之内完成从沙漠边缘到高原牧场的垂直切换。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

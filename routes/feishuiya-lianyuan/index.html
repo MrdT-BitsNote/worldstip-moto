@@ -30,7 +30,7 @@
   "description": "飞水涯景区位于涟源市杨市镇大坳村，是一处以峡谷、瀑布、溪流与原始次生林为主的生态景区，峡谷幽深、飞瀑流泉、绿树成荫，夏季清凉避暑、可玩水溯溪。本线从珠山公园集合点南行进入飞水涯，沿峡谷兜风、看飞瀑流泉、徒步木栈道亲水，是娄底南线轻松的峡谷亲水骑游，单程约 50km、可一日往返…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "飞水涯景区位于涟源市杨市镇大坳村，是一处以峡谷、瀑布、溪流与原始次生林为主的生态景区，峡谷幽深、飞瀑流泉、绿树成荫，夏季清凉避暑、可玩水溯溪。本线从珠山公园集合点南行进入飞水涯，沿峡谷兜风、看飞瀑流泉、徒步木栈道亲水，是娄底南线轻松的峡谷亲水骑游，单程约 50km、可一日往返…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

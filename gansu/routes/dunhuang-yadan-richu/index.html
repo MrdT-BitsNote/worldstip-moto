@@ -30,7 +30,7 @@
   "description": "敦煌西线的终极目标：沿玉门关继续西北深入戈壁约90公里，抵达罗布泊边缘的雅丹国家地质公园——\"狮身人面\"\"孔雀玉立\"\"西海舰队\"等风蚀土丘群在日落前两小时被染成金红色，是全程300公里丝路遗产线上最震撼的一幕；往返360公里建议分两日或清晨出发、看完日落连夜返程。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "敦煌西线的终极目标：沿玉门关继续西北深入戈壁约90公里，抵达罗布泊边缘的雅丹国家地质公园——\"狮身人面\"\"孔雀玉立\"\"西海舰队\"等风蚀土丘群在日落前两小时被染成金红色，是全程300公里丝路遗产线上最震撼的一幕；往返360公里建议分两日或清晨出发、看完日落连夜返程。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

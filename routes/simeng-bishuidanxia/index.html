@@ -30,7 +30,7 @@
   "description": "思蒙碧水丹霞（思蒙国家湿地公园）位于溆浦县思蒙镇，是国家 4A 级景区、入选“新潇湘八景”，素有“小桂林”之誉，十里碧水绕丹峰、丹霞山水绵延铺展，是屈原行吟求索的核心承载地（《山鬼》“深林杳以冥冥兮，乃猨狖之所居”即描摹此地）…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "思蒙碧水丹霞（思蒙国家湿地公园）位于溆浦县思蒙镇，是国家 4A 级景区、入选“新潇湘八景”，素有“小桂林”之誉，十里碧水绕丹峰、丹霞山水绵延铺展，是屈原行吟求索的核心承载地（《山鬼》“深林杳以冥冥兮，乃猨狖之所居”即描摹此地）…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

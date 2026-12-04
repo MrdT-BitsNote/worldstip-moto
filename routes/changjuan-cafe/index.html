@@ -30,7 +30,7 @@
   "description": "郴州长卷（二期商业街）是苏仙区禁摩区外的复古文旅街区，文创小店与咖啡馆密集；王仙岭是城东南 山岭公园，登高可眺郴州城。本线串联郴州长卷古街咖啡与王仙岭观景，是市区禁摩区外最适合“咖啡+慢骑+观景”的城市线，路面平整、古街山岭兼具，适合下午约骑歇脚…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "郴州长卷（二期商业街）是苏仙区禁摩区外的复古文旅街区，文创小店与咖啡馆密集；王仙岭是城东南 山岭公园，登高可眺郴州城。本线串联郴州长卷古街咖啡与王仙岭观景，是市区禁摩区外最适合“咖啡+慢骑+观景”的城市线，路面平整、古街山岭兼具，适合下午约骑歇脚…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

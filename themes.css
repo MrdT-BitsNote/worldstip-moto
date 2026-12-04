@@ -259,3 +259,68 @@ html[data-theme='main'] .hub-badge {
 html[data-theme='main'] .hub-badge .hub-title { color: var(--gold-2) !important; }
 html[data-theme='main'] .hub-badge .hub-kicker { color: var(--gold) !important; }
 html[data-theme='main'] .hub-sub { color: var(--ink-2) !important; }
+
+/* ============================================================
+   导航菜单舒展度优化（主站风格）：英文文案较长，放宽容器与间距，
+   并把语言切换胶囊下移到导航下方，避免压住顶部菜单。
+   ============================================================ */
+html[data-theme='main'] .site-header .container {
+  max-width: 1120px !important;
+  gap: 32px;
+}
+html[data-theme='main'] .site-header nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 0;
+}
+html[data-theme='main'] .site-header nav a {
+  margin-left: 30px !important;
+  font-size: 14px !important;
+  letter-spacing: .2px;
+  white-space: nowrap;
+}
+html[data-theme='main'] .site-header nav a:first-child { margin-left: 0 !important; }
+html[data-theme='main'] .site-header nav a.nav-home {
+  margin-left: 30px !important;
+  padding: 8px 16px !important;
+}
+html[data-theme='main'] .brand {
+  font-size: 24px !important;
+  white-space: nowrap;
+}
+html[data-theme='main'] .brand-tag {
+  margin-left: 14px !important;
+  font-size: 13px !important;
+  white-space: nowrap;
+}
+/* 语言切换胶囊：从右上角下移到 header 下方右侧，不再遮挡导航 */
+html[data-theme='main'] .moto-lang {
+  top: 76px !important;
+  right: 18px !important;
+  padding: 4px !important;
+  gap: 3px !important;
+  background: rgba(13,20,22,.9) !important;
+  border-color: var(--brd) !important;
+}
+html[data-theme='main'] .moto-lang button {
+  padding: 7px 14px !important;
+  font-size: 13px !important;
+  color: var(--ink-2) !important;
+}
+html[data-theme='main'] .moto-lang button.on {
+  background: var(--gold) !important;
+  color: #0d1416 !important;
+}
+/* 窄屏：允许 brand-tag 隐藏，导航保持单行不堆叠 */
+@media(max-width: 980px){
+  html[data-theme='main'] .site-header .container { gap: 16px; }
+  html[data-theme='main'] .site-header nav a { margin-left: 16px !important; font-size: 13px !important; }
+  html[data-theme='main'] .site-header nav a.nav-home { margin-left: 16px !important; padding: 6px 10px !important; }
+  html[data-theme='main'] .brand-tag { display: none !important; }
+}
+@media(max-width: 640px){
+  html[data-theme='main'] .site-header nav { gap: 0; overflow-x: auto; }
+  html[data-theme='main'] .site-header nav a { margin-left: 12px !important; font-size: 12px !important; }
+  html[data-theme='main'] .site-header nav a.nav-home { margin-left: 12px !important; }
+}

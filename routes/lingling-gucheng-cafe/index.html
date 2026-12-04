@@ -30,7 +30,7 @@
   "description": "零陵古城是两千多年潇湘古城，潇湘二水汇流、古城墙与青石板街夜景最佳，文创小店与咖啡馆密集；柳子庙为纪念柳宗元（《永州八记》地），柳子街古韵悠然。本线串联零陵古城古街咖啡与柳子庙观景，是市区最适合“咖啡+慢骑+古街”的城市线，路面平整、古街江景兼具，适合下午约骑歇脚、夜游古城。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "零陵古城是两千多年潇湘古城，潇湘二水汇流、古城墙与青石板街夜景最佳，文创小店与咖啡馆密集；柳子庙为纪念柳宗元（《永州八记》地），柳子街古韵悠然。本线串联零陵古城古街咖啡与柳子庙观景，是市区最适合“咖啡+慢骑+古街”的城市线，路面平整、古街江景兼具，适合下午约骑歇脚、夜游古城。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

@@ -30,7 +30,7 @@
   "description": "青龙洲是资江中的洲岛绿地（青龙洲公园、上洲桥），滨江开阔、绿树成荫；金花公园为资阳区市民休闲绿地。本线在益阳资阳区沿资江串联青龙洲公园与金花公园，是市区北侧最轻松的滨江休闲骑，江风拂面、洲岛与城市绿地相映，路面平整、车流适中，适合傍晚兜风、看江与放松。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "青龙洲是资江中的洲岛绿地（青龙洲公园、上洲桥），滨江开阔、绿树成荫；金花公园为资阳区市民休闲绿地。本线在益阳资阳区沿资江串联青龙洲公园与金花公园，是市区北侧最轻松的滨江休闲骑，江风拂面、洲岛与城市绿地相映，路面平整、车流适中，适合傍晚兜风、看江与放松。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

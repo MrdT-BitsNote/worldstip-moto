@@ -30,7 +30,7 @@
   "description": "武陵山大道是张家界市区（永定区）的城市景观大道，沿澧水与奇峰展开、路面平整开阔；天门山脚的老道湾风景区则以溪谷、瀑布与山林步道著称，是市民近郊休闲的后花园。本线从市区大庸府城出发，沿武陵山大道兜风，再入老道湾赏溪谷山林，是张家界市区骑手周末带娃、赏景、放松的轻松近郊线。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "武陵山大道是张家界市区（永定区）的城市景观大道，沿澧水与奇峰展开、路面平整开阔；天门山脚的老道湾风景区则以溪谷、瀑布与山林步道著称，是市民近郊休闲的后花园。本线从市区大庸府城出发，沿武陵山大道兜风，再入老道湾赏溪谷山林，是张家界市区骑手周末带娃、赏景、放松的轻松近郊线。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

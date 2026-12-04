@@ -30,7 +30,7 @@
   "description": "便江是永兴县母亲河，碧水丹霞、山水相映，沿江有龙王庙、便江漂流与丹霞峰林，被誉为“小漓江”。本线从禁摩区外的许家洞镇集合点北行进入永兴便江，沿碧水丹霞风光带骑行，可乘船赏水上画廊、登岸探丹霞峰林，是郴州最具诗意的亲水骑游，夏季漂流最宜。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "便江是永兴县母亲河，碧水丹霞、山水相映，沿江有龙王庙、便江漂流与丹霞峰林，被誉为“小漓江”。本线从禁摩区外的许家洞镇集合点北行进入永兴便江，沿碧水丹霞风光带骑行，可乘船赏水上画廊、登岸探丹霞峰林，是郴州最具诗意的亲水骑游，夏季漂流最宜。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

@@ -30,7 +30,7 @@
   "description": "壶瓶山位于石门县西北、湘鄂交界，主峰海拔 2098.7m，是“湖南屋脊”、国家级自然保护区，原始森林覆盖率极高，有峡谷、瀑布群、珙桐（中国鸽子花）与猕猴。本线从常德市区西行经石门、龙王洞深入壶瓶山，是常德最硬核的长途生态穿越线，单程约 200km、建议安排两天，夏季避暑、春季观珙桐最宜。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "壶瓶山位于石门县西北、湘鄂交界，主峰海拔 2098.7m，是“湖南屋脊”、国家级自然保护区，原始森林覆盖率极高，有峡谷、瀑布群、珙桐（中国鸽子花）与猕猴。本线从常德市区西行经石门、龙王洞深入壶瓶山，是常德最硬核的长途生态穿越线，单程约 200km、建议安排两天，夏季避暑、春季观珙桐最宜。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

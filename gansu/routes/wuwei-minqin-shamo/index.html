@@ -30,7 +30,7 @@
   "description": "骑进腾格里与巴丹吉林两大沙漠的夹缝绿洲：民勤沙漠雕塑公园72座大地艺术散布沙丘之间，瑞安堡为民国\"沙漠故宫\"式地主庄园，红崖山水库号称\"亚洲最大沙漠水库\"；夜宿摘星小镇太空舱，银河垂野的震撼全国罕见，建议两日骑行宿民勤县城或小镇。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "骑进腾格里与巴丹吉林两大沙漠的夹缝绿洲：民勤沙漠雕塑公园72座大地艺术散布沙丘之间，瑞安堡为民国\"沙漠故宫\"式地主庄园，红崖山水库号称\"亚洲最大沙漠水库\"；夜宿摘星小镇太空舱，银河垂野的震撼全国罕见，建议两日骑行宿民勤县城或小镇。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

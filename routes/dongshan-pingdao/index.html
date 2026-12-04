@@ -30,7 +30,7 @@
   "description": "东山景区位于零陵古城对岸，登东山可俯瞰古城+潇水“山城水”全景，是唐代诗路（白居易、徐霞客打卡）；怀素公园纪念草圣怀素；萍岛为潇湘二水汇流处、潇湘八景“潇湘夜雨”地。本线在零陵城区串联东山观景、怀素公园与萍岛，沿滨江绿道兜风，是市区骑手周末近郊轻松赏景的去处，路面平整、山城水兼具。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "东山景区位于零陵古城对岸，登东山可俯瞰古城+潇水“山城水”全景，是唐代诗路（白居易、徐霞客打卡）；怀素公园纪念草圣怀素；萍岛为潇湘二水汇流处、潇湘八景“潇湘夜雨”地。本线在零陵城区串联东山观景、怀素公园与萍岛，沿滨江绿道兜风，是市区骑手周末近郊轻松赏景的去处，路面平整、山城水兼具。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

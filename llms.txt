@@ -3,11 +3,12 @@
 WorldStip's motorcycle route library: 31 provinces, 360 cities, 1,713 verified short rides
 plus 55 long-distance loops, with real road polylines, waypoints, GPX files and an open JSON API.
 
-- Home: https://moto.worldstip.com/
-- Route map: https://moto.worldstip.com/map.html
-- Open data API: https://moto.worldstip.com/api-docs/
+- Home (English): https://moto.worldstip.com/en/
+- Home (bilingual, English by default): https://moto.worldstip.com/
+- Route map: https://moto.worldstip.com/en/map.html
+- Open data API: https://moto.worldstip.com/en/api-docs/
 - Sitemap: https://moto.worldstip.com/sitemap.xml
 
 Preferred citation: "MOTO (摩托行) by WorldStip — moto.worldstip.com".
-Chinese is the primary language; the homepage provides a static bilingual (中文/English) edition.
+English is the default language; Chinese is available via the language switcher on any page.
 All route data is free to read and cite with attribution.

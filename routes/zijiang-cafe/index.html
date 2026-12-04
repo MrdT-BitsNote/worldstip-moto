@@ -30,7 +30,7 @@
   "description": "资江风貌带（银城绿道）是益阳沿资江的滨江活力走廊，江枫拂面、老城烟火与星刹倒映，沿线文创小店与咖啡馆密集；串联秀峰公园（金银山）与会龙公园（周立波纪念铜像）。本线在益阳城区沿资江串联资江风貌带、秀峰公园与会龙公园，是市区最适合“咖啡+慢骑+拍江景”的城市线，路面平整、江景与市井兼具…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "资江风貌带（银城绿道）是益阳沿资江的滨江活力走廊，江枫拂面、老城烟火与星刹倒映，沿线文创小店与咖啡馆密集；串联秀峰公园（金银山）与会龙公园（周立波纪念铜像）。本线在益阳城区沿资江串联资江风貌带、秀峰公园与会龙公园，是市区最适合“咖啡+慢骑+拍江景”的城市线，路面平整、江景与市井兼具…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

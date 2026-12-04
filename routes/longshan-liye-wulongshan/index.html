@@ -30,7 +30,7 @@
   "description": "里耶古城位于龙山县南部酉水河畔，是\"楚蜀通津\"千年古城、土家族发祥地，2002 年出土 3.7 万余枚秦简、震惊世界，被誉为\"北有西安兵马俑、南有里耶秦简牍\"，是全国重点文保、国家级历史文化名镇；乌龙山大峡谷位于龙山桂塘镇，是湖南十大最美地质公园之一、喀斯特峡谷与溶洞群密布，号称\"世界溶洞博物馆\"…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "里耶古城位于龙山县南部酉水河畔，是\"楚蜀通津\"千年古城、土家族发祥地，2002 年出土 3.7 万余枚秦简、震惊世界，被誉为\"北有西安兵马俑、南有里耶秦简牍\"，是全国重点文保、国家级历史文化名镇；乌龙山大峡谷位于龙山桂塘镇，是湖南十大最美地质公园之一、喀斯特峡谷与溶洞群密布，号称\"世界溶洞博物馆\"…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

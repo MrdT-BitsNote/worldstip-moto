@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://moto.worldstip.com/">
 <link rel="alternate" hreflang="en" href="https://moto.worldstip.com/en/">
     <link rel="alternate" hreflang="zh-CN" href="https://moto.worldstip.com/">
-<link rel="alternate" hreflang="x-default" href="https://moto.worldstip.com/">
+<link rel="alternate" hreflang="x-default" href="https://moto.worldstip.com/en/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="摩托行 MOTO">
 <meta property="og:locale" content="zh_CN">
@@ -32,7 +32,7 @@
   "description": "按省市组织的摩托车市区周边短途路线库：31 个省区、360 个地市、1713 条路线（含 1658 条实测短途 + 55 条长途环线）。真实坐标、真实道路折线、禁摩合规校验，附全站路线地图与开放 JSON 数据接口。 MOTO by WorldStip: motorcycle route library across 31 provinces, 360 cities and 1,713 rides (1,658 verified short rides + 55 long-distance loops), with real road polylines, waypoints, GPX and an open JSON API.",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -69,7 +69,7 @@
     "alternativeHeadline": "MOTO · Short motorcycle rides around Chinese cities",
     "description": "按省市组织的摩托车市区周边短途路线库：31 个省区、360 个地市、1713 条路线（含 1658 条实测短途 + 55 条长途环线）。真实坐标、真实道路折线、禁摩合规校验，附全站路线地图与开放 JSON 数据接口。 MOTO by WorldStip: motorcycle route library across 31 provinces, 360 cities and 1,713 rides (1,658 verified short rides + 55 long-distance loops), with real road polylines, waypoints, GPX and an open JSON API.",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -105,10 +105,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

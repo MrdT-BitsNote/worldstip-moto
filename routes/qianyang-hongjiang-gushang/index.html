@@ -30,7 +30,7 @@
   "description": "黔阳古城位于洪江市黔城镇、沅水与㵲水汇流处，有 2200 年历史、是全国保存最完好的明清古城之一，素有“滇黔门户”“湘西第一古镇”之称（比凤凰早 900 年、比丽江大研早 1400 年），唐代王昌龄贬龙标尉在此写下“洛阳亲友如相问，一片冰心在玉壶”，芙蓉楼为全国文保、碑廊嵌颜真卿黄庭坚米芾苏轼石刻…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "黔阳古城位于洪江市黔城镇、沅水与㵲水汇流处，有 2200 年历史、是全国保存最完好的明清古城之一，素有“滇黔门户”“湘西第一古镇”之称（比凤凰早 900 年、比丽江大研早 1400 年），唐代王昌龄贬龙标尉在此写下“洛阳亲友如相问，一片冰心在玉壶”，芙蓉楼为全国文保、碑廊嵌颜真卿黄庭坚米芾苏轼石刻…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

@@ -30,7 +30,7 @@
   "description": "武陵源核心景区外围分布着宝峰湖（高峡平湖、可泛舟）、百丈峡（绝壁千仞的峡谷古道）与黄龙洞（大型溶洞、地下暗河）三处山水名胜，均由景区公路相连、路况平整、车程短。本线从武陵源标志门出发串联三景，是张家界最轻松、最经典的山水观光骑游，湖光、峡谷与溶洞一次收齐，适合家庭与休闲骑友…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "武陵源核心景区外围分布着宝峰湖（高峡平湖、可泛舟）、百丈峡（绝壁千仞的峡谷古道）与黄龙洞（大型溶洞、地下暗河）三处山水名胜，均由景区公路相连、路况平整、车程短。本线从武陵源标志门出发串联三景，是张家界最轻松、最经典的山水观光骑游，湖光、峡谷与溶洞一次收齐，适合家庭与休闲骑友…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

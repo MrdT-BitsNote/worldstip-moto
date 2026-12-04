@@ -30,7 +30,7 @@
   "description": "紫鹊界梯田位于新化县水车镇，始于秦汉、盛于宋明，已有 2000 余年历史，是苗、瑶、侗、汉多民族先民共同开垦的杰作，2014 年入选首批世界灌溉工程遗产、2018 年被联合国粮农组织认定为全球重要农业文化遗产，是湖南唯一拥有世界“双遗产”头衔的景区…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "紫鹊界梯田位于新化县水车镇，始于秦汉、盛于宋明，已有 2000 余年历史，是苗、瑶、侗、汉多民族先民共同开垦的杰作，2014 年入选首批世界灌溉工程遗产、2018 年被联合国粮农组织认定为全球重要农业文化遗产，是湖南唯一拥有世界“双遗产”头衔的景区…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

@@ -30,7 +30,7 @@
   "description": "十八洞村位于花垣县双龙镇、武陵山腹地，是苗族聚居古村落、因村内 18 个天然溶洞得名，2013 年 11 月 3 日\"精准扶贫\"重要理念在此首倡，是全国脱贫攻坚楷模、世界\"最佳旅游乡村\"、矮寨·十八洞·德夯大峡谷 5A 景区核心板块，森林覆盖率 80%、苗家木楼依山而建、梯田云海环绕…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "十八洞村位于花垣县双龙镇、武陵山腹地，是苗族聚居古村落、因村内 18 个天然溶洞得名，2013 年 11 月 3 日\"精准扶贫\"重要理念在此首倡，是全国脱贫攻坚楷模、世界\"最佳旅游乡村\"、矮寨·十八洞·德夯大峡谷 5A 景区核心板块，森林覆盖率 80%、苗家木楼依山而建、梯田云海环绕…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

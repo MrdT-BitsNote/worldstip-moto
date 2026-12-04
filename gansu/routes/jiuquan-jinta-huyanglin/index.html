@@ -30,7 +30,7 @@
   "description": "甘肃秋色最美的地方：市区北行约60公里到金塔县，万亩人工胡杨林沿金波湖铺展，金秋十月胡杨、湖水、芦苇与红柳同框，倒影金黄——与额济纳胡杨的苍凉不同，金塔胡杨秀气水润；可续骑鸳鸯湖与航天镇方向，建议两日骑行宿金塔县城，掐准10月上中旬金黄期。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "甘肃秋色最美的地方：市区北行约60公里到金塔县，万亩人工胡杨林沿金波湖铺展，金秋十月胡杨、湖水、芦苇与红柳同框，倒影金黄——与额济纳胡杨的苍凉不同，金塔胡杨秀气水润；可续骑鸳鸯湖与航天镇方向，建议两日骑行宿金塔县城，掐准10月上中旬金黄期。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

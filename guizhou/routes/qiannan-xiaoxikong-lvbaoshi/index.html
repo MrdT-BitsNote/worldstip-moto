@@ -30,7 +30,7 @@
   "description": "黔南摩旅头号招牌：从都匀南行省道至荔波小七孔景区——被誉为\"地球腰带上的绿宝石\"的世界自然遗产，七孔古桥下翡翠色河水清澈见底、68级跌水瀑布层叠、水上森林根须缠绕于碧水之中；省道沿喀斯特峰丛穿行，弯线舒展、峰林田园交替，是黔南最具地质奇观感的骑行线。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "黔南摩旅头号招牌：从都匀南行省道至荔波小七孔景区——被誉为\"地球腰带上的绿宝石\"的世界自然遗产，七孔古桥下翡翠色河水清澈见底、68级跌水瀑布层叠、水上森林根须缠绕于碧水之中；省道沿喀斯特峰丛穿行，弯线舒展、峰林田园交替，是黔南最具地质奇观感的骑行线。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

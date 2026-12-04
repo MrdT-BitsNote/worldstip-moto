@@ -30,7 +30,7 @@
   "description": "从世界魔鬼城出发的休闲骑游线：串联克拉玛依河、黑油山、白杨河大峡谷、世界魔鬼城、艾里克湖（新疆维吾尔自治区克拉玛依市克拉玛依区迎宾街道滨河南路与迎宾路交叉口西50米、新疆维吾尔自治区克拉玛依市克拉玛依区准格尔路与滨河北路、新疆维吾尔自治区克拉玛依市乌尔禾区柳树街街道、乌尔禾区…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "从世界魔鬼城出发的休闲骑游线：串联克拉玛依河、黑油山、白杨河大峡谷、世界魔鬼城、艾里克湖（新疆维吾尔自治区克拉玛依市克拉玛依区迎宾街道滨河南路与迎宾路交叉口西50米、新疆维吾尔自治区克拉玛依市克拉玛依区准格尔路与滨河北路、新疆维吾尔自治区克拉玛依市乌尔禾区柳树街街道、乌尔禾区…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

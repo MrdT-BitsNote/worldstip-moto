@@ -30,7 +30,7 @@
   "description": "汕头小公园开埠区为\"百载商埠\"历史核心，骑楼建筑群保存完好，南洋风格与潮汕传统交织；穿梭老城区街巷，汕头旅社网红墙、西堤公园、老妈宫戏台串联，一路骑一路吃——牛肉丸、粿条、肠粉、功夫茶，潮汕美食是汕头骑行的最大亮点。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "汕头小公园开埠区为\"百载商埠\"历史核心，骑楼建筑群保存完好，南洋风格与潮汕传统交织；穿梭老城区街巷，汕头旅社网红墙、西堤公园、老妈宫戏台串联，一路骑一路吃——牛肉丸、粿条、肠粉、功夫茶，潮汕美食是汕头骑行的最大亮点。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

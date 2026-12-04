@@ -30,7 +30,7 @@
   "description": "千家峒景区位于江永县、都庞岭下，是瑶族传说中的“世外桃源”与瑶乡发源地，四面环山、中为盆地，有古村落、梯田、溪流与瑶族民俗，被誉为瑶族“失落的故乡”。本线从零陵古城西南行深入江永千家峒，探瑶乡盆地山水、古村与梯田，是永州最具神秘色彩的瑶乡秘境骑游，单程约 120km、建议安排两天…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "千家峒景区位于江永县、都庞岭下，是瑶族传说中的“世外桃源”与瑶乡发源地，四面环山、中为盆地，有古村落、梯田、溪流与瑶族民俗，被誉为瑶族“失落的故乡”。本线从零陵古城西南行深入江永千家峒，探瑶乡盆地山水、古村与梯田，是永州最具神秘色彩的瑶乡秘境骑游，单程约 120km、建议安排两天…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

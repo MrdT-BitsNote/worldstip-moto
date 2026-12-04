@@ -30,7 +30,7 @@
   "description": "衡阳城南（禁摩区外）的近郊休闲骑，串联南湖景区、衡阳植物园与双水湾大雁文化园（大雁主题、露营与萌宠），沿城南绿道与园区路慢骑约 28km，绿地开阔、湖景与田园兼具，是市区骑手周末带娃、赏花、兜风的轻松去处（城区核心禁摩，本线全程在禁摩区外）。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "衡阳城南（禁摩区外）的近郊休闲骑，串联南湖景区、衡阳植物园与双水湾大雁文化园（大雁主题、露营与萌宠），沿城南绿道与园区路慢骑约 28km，绿地开阔、湖景与田园兼具，是市区骑手周末带娃、赏花、兜风的轻松去处（城区核心禁摩，本线全程在禁摩区外）。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

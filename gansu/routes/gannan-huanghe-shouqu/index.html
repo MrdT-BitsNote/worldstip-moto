@@ -30,7 +30,7 @@
   "description": "骑到黄河的第一个大拐弯：从合作西南行经桑科、阿木去乎抵玛曲——藏语\"玛曲\"即黄河，天下黄河第一弯在县城边缓缓转身；再深入阿万仓湿地，黄河支流如银色哈达散落草原，娘玛寺的巨型转经筒矗立水畔，是甘南景色最野的一程，建议两日宿玛曲县城。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "骑到黄河的第一个大拐弯：从合作西南行经桑科、阿木去乎抵玛曲——藏语\"玛曲\"即黄河，天下黄河第一弯在县城边缓缓转身；再深入阿万仓湿地，黄河支流如银色哈达散落草原，娘玛寺的巨型转经筒矗立水畔，是甘南景色最野的一程，建议两日宿玛曲县城。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

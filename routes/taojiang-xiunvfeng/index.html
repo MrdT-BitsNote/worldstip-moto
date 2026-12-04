@@ -30,7 +30,7 @@
   "description": "修山镇坐落在资江中游北岸的羞女山下，以羞女峰与丰富的竹林资源著称。本线从益阳城区西行进入桃江修山，沿羞女峰盘山公路而上，山势俊秀、资江绕山，登顶可俯瞰资江大拐弯与万亩竹海，是益阳西向经典的攻山压弯与登高观景线，建议结伴、控速、量力而行。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "修山镇坐落在资江中游北岸的羞女山下，以羞女峰与丰富的竹林资源著称。本线从益阳城区西行进入桃江修山，沿羞女峰盘山公路而上，山势俊秀、资江绕山，登顶可俯瞰资江大拐弯与万亩竹海，是益阳西向经典的攻山压弯与登高观景线，建议结伴、控速、量力而行。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

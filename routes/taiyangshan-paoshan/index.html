@@ -30,7 +30,7 @@
   "description": "太阳山古称阳山，是武陵山脉向东延伸的最后一座高峰，主峰海拔 568.4m，史称”玄天第一峰”，距常德市区仅 15km，是常德骑手公认的练坡圣地。本线从常德市区北上直插太阳山南坡，挑战”陡的不敢第二次骑”的魔鬼坡道，登顶普光寺（明万历古刹）俯瞰柳叶湖全貌与常德城区，山脚有农家乐腊肉焖黄鳝配山泉米酒…",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "太阳山古称阳山，是武陵山脉向东延伸的最后一座高峰，主峰海拔 568.4m，史称”玄天第一峰”，距常德市区仅 15km，是常德骑手公认的练坡圣地。本线从常德市区北上直插太阳山南坡，挑战”陡的不敢第二次骑”的魔鬼坡道，登顶普光寺（明万历古刹）俯瞰柳叶湖全貌与常德城区，山脚有农家乐腊肉焖黄鳝配山泉米酒…",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

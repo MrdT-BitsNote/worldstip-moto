@@ -30,7 +30,7 @@
   "description": "重庆摩旅的天花板级路线：「大金佛山178环山趣驾」全长178km，串联14镇68村，涵盖峡谷、高山湖泊、喀斯特森林、瀑布、温泉、古村18种地貌景观；北坡G243弯多路窄、南坡S104视距舒展，累计通车超1200万辆次，获评国家交旅融合示范案例，被B站摩友称为「重庆骑行天花板」。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "重庆摩旅的天花板级路线：「大金佛山178环山趣驾」全长178km，串联14镇68村，涵盖峡谷、高山湖泊、喀斯特森林、瀑布、温泉、古村18种地貌景观；北坡G243弯多路窄、南坡S104视距舒展，累计通车超1200万辆次，获评国家交旅融合示范案例，被B站摩友称为「重庆骑行天花板」。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;

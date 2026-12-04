@@ -30,7 +30,7 @@
   "description": "中国最美乡村的摩托车穿越线：从上饶出发北行至婺源县，经李坑至江岭，公路在徽派白墙黛瓦村落与层层梯田之间穿行。3月中旬至4月中旬油菜花盛开时，金黄花海铺满山谷、白墙村落点缀其间，是中国最具代表性的田园骑行线路。省道与县道交替，路况良好、弯线舒展。",
   "inLanguage": "zh-CN",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "isPartOf": {
     "@type": "WebSite",
     "name": "摩托行 MOTO",
@@ -73,7 +73,7 @@
     "alternativeHeadline": "Motorcycle Route · MOTO",
     "description": "中国最美乡村的摩托车穿越线：从上饶出发北行至婺源县，经李坑至江岭，公路在徽派白墙黛瓦村落与层层梯田之间穿行。3月中旬至4月中旬油菜花盛开时，金黄花海铺满山谷、白墙村落点缀其间，是中国最具代表性的田园骑行线路。省道与县道交替，路况良好、弯线舒展。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Organization",
       "name": "MrdT",
@@ -107,10 +107,10 @@ html[data-lang="both"] .i18n-en{display:block!important;font-family:var(--font-s
 </style>
 <script id="moto-i18n-js">
 (function(){
-  var K='moto-lang',L='zh';
-  try{L=localStorage.getItem(K)||'zh'}catch(e){}
-  if(['zh','en','both'].indexOf(L)<0)L='zh';
-  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);try{localStorage.setItem(K,v)}catch(e){}
+  var K='moto-lang-v2',L='en';
+  try{L=localStorage.getItem(K)||'en'}catch(e){}
+  if(['zh','en','both'].indexOf(L)<0)L='en';
+  function apply(v){L=v;document.documentElement.setAttribute('data-lang',v);document.documentElement.setAttribute('lang',v==='zh'?'zh-CN':'en');try{localStorage.setItem(K,v)}catch(e){}
     var bs=document.querySelectorAll('.moto-lang button');for(var i=0;i<bs.length;i++){bs[i].classList.toggle('on',bs[i].getAttribute('data-v')===v)}}
   apply(L);
   function mount(){if(document.querySelector('.moto-lang'))return;
